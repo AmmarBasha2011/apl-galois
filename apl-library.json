@@ -1,20 +1,20 @@
 {
-  "name": "galois",
-  "package": "galois",
-  "version": "1.0.0",
-  "title": "مكتبة galois — مكتبة galois للغة APL للغة APL",
-  "description": "مكتبة galois للغة APL. كلمات عربية للغة APL تلف حزمة galois.",
-  "entry": "galois_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "galois"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "galois"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-galois"
+ "name": "galois",
+ "package": "galois",
+ "version": "1.0.0",
+ "title": "مكتبة galois للغة APL",
+ "description": "مكتبة galois للغة APL. كلمات عربية للغة APL تلف حزمة galois.",
+ "entry": "galois_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "galois"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "galois"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-galois"
 }
