@@ -3,7 +3,7 @@
  "package": "galois",
  "version": "1.0.0",
  "title": "مكتبة galois للغة APL",
- "description": "مكتبة galois للغة APL. كلمات عربية للغة APL تلف حزمة galois.",
+ "description": "حقول جالوا وحسابات الترميز بأسماء عربية: فكّ ترميز BCH وكشف الأخطاء.",
  "entry": "galois_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
